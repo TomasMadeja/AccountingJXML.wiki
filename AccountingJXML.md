@@ -31,11 +31,11 @@ Student are to design and develop Java application for recording income and spen
 * export data in fitting format into PDF
 
 ##### Every store income will include the following information:
-    * information about buyer
-    * information about recipient
-    * (datum vystavení dokladu)
-    * (datum splatnosti dokladu)
-    * (seznam fakturovaných položek)
+* information about buyer
+* information about recipient
+* (datum vystavení dokladu)
+* (datum splatnosti dokladu)
+* (seznam fakturovaných položek)
 
 #### **Roles:**
 * XML database -[Tomáš Madeja](https://github.com/ultramegapotato)
