@@ -1,4 +1,4 @@
 Welcome to the AccountingJXML wiki!
 
 # Contents
-* [Introduction](https://github.com/TomasMadeja/AccountingJXML/wiki/AccountingJXML)
+* Introduction [(cz)](https://github.com/TomasMadeja/AccountingJXML/wiki/AccountingJXML-(cz))[(en)](https://github.com/TomasMadeja/AccountingJXML/wiki/AccountingJXML-(en))
