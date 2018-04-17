@@ -29,6 +29,7 @@ Student are to design and develop Java application for recording income and spen
     * adding new spending(?)
     * calculate gains/losses since the start of year (účetního období)
     * export data in fitting format into PDF
+
 ##### Every store income will include the following information:
     * information about buyer
     * information about recipient
