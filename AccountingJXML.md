@@ -1,0 +1,24 @@
+# AccountingJXML: Evidence příjmů a výdajů
+
+Předběžné zadání:
+
+Studenti navrhnou a vytvoří desktopovou aplikaci v Javě pro evidenci příjmů a výdajů drobného živnostvníka, která bude data ukládat ve vhodné podobě do nativní XML databáze. K danému účelu studenti navrhnou strukturu XML dat a popíší ji ve formátu XML Schema. Systém by měl umět:
+zaevidovat nový příjem
+zaevidovat nový výdaj
+spočítat zisk/ztrátu od začátku účetního období (roku)
+provést export do dat ve vhodné podobě do PDF.
+Ke každé platbě se budou evidovat následující údaje:
+údaje o plátci
+údaje o příjemci
+datum vystavení dokladu
+datum splatnosti dokladu
+seznam fakturovaných položek.
+
+# AccountingJXML
+
+#### **Members:**
+* [Monika Ležatková](https://github.com/MonikaLezatkova)
+* [Tomáš Madeja](https://github.com/ultramegapotato)
+* [Martin Trubelík](https://github.com/MartinTrubelik)
+
+#### **Assignment:**
