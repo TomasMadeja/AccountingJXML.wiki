@@ -1,20 +1,37 @@
 # AccountingJXML: Evidence příjmů a výdajů
 
+#### **Vedoucí:**
+* [Mgr. Luděk Bártek, Ph.D.](https://github.com/ludekbartek)
+
+#### **Členové:**
+* [Monika Ležatková](https://github.com/MonikaLezatkova)
+* [Tomáš Madeja](https://github.com/ultramegapotato)
+* [Martin Trubelík](https://github.com/MartinTrubelik)
+
 Předběžné zadání:
 
-Studenti navrhnou a vytvoří desktopovou aplikaci v Javě pro evidenci příjmů a výdajů drobného živnostvníka, která bude data ukládat ve vhodné podobě do nativní XML databáze. K danému účelu studenti navrhnou strukturu XML dat a popíší ji ve formátu XML Schema. Systém by měl umět:
-zaevidovat nový příjem
-zaevidovat nový výdaj
-spočítat zisk/ztrátu od začátku účetního období (roku)
-provést export do dat ve vhodné podobě do PDF.
-Ke každé platbě se budou evidovat následující údaje:
-údaje o plátci
-údaje o příjemci
-datum vystavení dokladu
-datum splatnosti dokladu
-seznam fakturovaných položek.
+Studenti navrhnou a vytvoří desktopovou aplikaci v Javě pro evidenci příjmů a výdajů drobného živnostvníka, která bude data ukládat ve vhodné podobě do nativní XML databáze. K danému účelu studenti navrhnou strukturu XML dat a popíší ji ve formátu XML Schema. 
+##### Systém by měl umět:
+* zaevidovat nový příjem
+* zaevidovat nový výdaj
+* spočítat zisk/ztrátu od začátku účetního období (roku)
+* provést export do dat ve vhodné podobě do PDF.
+##### Ke každé platbě se budou evidovat následující údaje:
+* údaje o plátci
+* údaje o příjemci
+* datum vystavení dokladu
+* datum splatnosti dokladu
+* seznam fakturovaných položek.
+
+#### **Role:**
+* XML databáze -[Tomáš Madeja](https://github.com/ultramegapotato)
+* Funkcionalita - [Martin Trubelík](https://github.com/MartinTrubelik)
+* GUI - [Monika Ležatková](https://github.com/MonikaLezatkova)
 
 # AccountingJXML
+
+#### **Head of the project:**
+* [Mgr. Luděk Bártek, Ph.D.](https://github.com/ludekbartek)
 
 #### **Members:**
 * [Monika Ležatková](https://github.com/MonikaLezatkova)
