@@ -8,7 +8,7 @@
 * [Tomáš Madeja](https://github.com/TomasMadeja)
 * [Martin Trubelík](https://github.com/MartinTrubelik)
 
-Předběžné zadání:
+#### **Zadání:**
 
 Studenti navrhnou a vytvoří desktopovou aplikaci v Javě pro evidenci příjmů a výdajů drobného živnostvníka, která bude data ukládat ve vhodné podobě do nativní XML databáze. K danému účelu studenti navrhnou strukturu XML dat a popíší ji ve formátu XML Schema. 
 ##### Systém by měl umět:
