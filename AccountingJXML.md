@@ -28,7 +28,7 @@ Studenti navrhnou a vytvoří desktopovou aplikaci v Javě pro evidenci příjm�
 * Funkcionalita - [Martin Trubelík](https://github.com/MartinTrubelik)
 * GUI - [Monika Ležatková](https://github.com/MonikaLezatkova)
 
-# AccountingJXML
+# AccountingJXML: Records of incomes and expenditures
 
 #### **Head of the project:**
 * [Mgr. Luděk Bártek, Ph.D.](https://github.com/ludekbartek)
