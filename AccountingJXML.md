@@ -24,13 +24,13 @@ seznam fakturovaných položek.
 #### **Assignment:**
 
 Student are to design and develop Java application for recording income and spending of (výdajů drobného živnostvníka), that stores data in fitting format within native XML database. To this end, students are to design structure of XML data and describe it using XML schema. 
-##### Functionality is to include: 
+#### Functionality is to include: 
     * adding new income(?)
     * adding new spending(?)
     * calculate gains/losses since the start of year (účetního období)
     * export data in fitting format into PDF
 
-##### Every store income will include the following information:
+#### Every store income will include the following information:
     * information about buyer
     * information about recipient
     * (datum vystavení dokladu)
