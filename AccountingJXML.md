@@ -5,7 +5,7 @@
 
 #### **Členové:**
 * [Monika Ležatková](https://github.com/MonikaLezatkova)
-* [Tomáš Madeja](https://github.com/ultramegapotato)
+* [Tomáš Madeja](https://github.com/TomasMadeja)
 * [Martin Trubelík](https://github.com/MartinTrubelik)
 
 Předběžné zadání:
@@ -24,7 +24,7 @@ Studenti navrhnou a vytvoří desktopovou aplikaci v Javě pro evidenci příjm�
 * seznam fakturovaných položek.
 
 #### **Role:**
-* XML databáze -[Tomáš Madeja](https://github.com/ultramegapotato)
+* XML databáze - [Tomáš Madeja](https://github.com/TomasMadeja)
 * Funkcionalita - [Martin Trubelík](https://github.com/MartinTrubelik)
 * GUI - [Monika Ležatková](https://github.com/MonikaLezatkova)
 
@@ -35,7 +35,7 @@ Studenti navrhnou a vytvoří desktopovou aplikaci v Javě pro evidenci příjm�
 
 #### **Members:**
 * [Monika Ležatková](https://github.com/MonikaLezatkova)
-* [Tomáš Madeja](https://github.com/ultramegapotato)
+* [Tomáš Madeja](https://github.com/TomasMadeja)
 * [Martin Trubelík](https://github.com/MartinTrubelik)
 
 #### **Assignment:**
@@ -55,6 +55,6 @@ Student are to design and develop Java application for recording income and spen
 * (seznam fakturovaných položek)
 
 #### **Roles:**
-* XML database -[Tomáš Madeja](https://github.com/ultramegapotato)
+* XML database - [Tomáš Madeja](https://github.com/TomasMadeja)
 * Functionality - [Martin Trubelík](https://github.com/MartinTrubelik)
 * GUI - [Monika Ležatková](https://github.com/MonikaLezatkova)
