@@ -22,3 +22,5 @@ seznam fakturovaných položek.
 * [Martin Trubelík](https://github.com/MartinTrubelik)
 
 #### **Assignment:**
+
+Student are to design and develop Java application for recording income and spending of (výdajů drobného živnostvníka), that stores data in fitting format within native XML database. To this end, students are to design structure of XML data and describe it using XML schema. 
