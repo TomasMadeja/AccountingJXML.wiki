@@ -41,11 +41,11 @@ Studenti navrhnou a vytvoří desktopovou aplikaci v Javě pro evidenci příjm�
 #### **Assignment:**
 
 Student are to design and develop Java application for recording income and spending of small business owner, that stores data in fitting format within native XML database. To this end, students are to design structure of XML data and describe it using XML schema. 
-##### Functionality is to:
+##### Functionality is to be capable of:
 * adding new revenue
 * adding new expenditure
-* calculate gains/losses since the start of accounting period (year)
-* export data in fitting format into PDF
+* calculating gains/losses since the start of accounting period (year)
+* exporting data in fitting format into PDF
 
 ##### Every store income will include the following information:
 * payer information
