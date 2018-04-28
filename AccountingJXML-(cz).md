@@ -7,6 +7,7 @@
 * [Monika Ležatková](https://github.com/MonikaLezatkova)
 * [Tomáš Madeja](https://github.com/TomasMadeja)
 * [Martin Trubelík](https://github.com/MartinTrubelik)
+* [Zdeněk David](https://github.com/Zdendav)
 
 #### **Zadání:**
 
@@ -27,3 +28,4 @@ Studenti navrhnou a vytvoří desktopovou aplikaci v Javě pro evidenci příjm�
 * XML databáze - [Tomáš Madeja](https://github.com/TomasMadeja)
 * Funkcionalita - [Martin Trubelík](https://github.com/MartinTrubelik)
 * GUI - [Monika Ležatková](https://github.com/MonikaLezatkova)
+* wiki, web - [Zdeněk David](https://github.com/Zdendav)
