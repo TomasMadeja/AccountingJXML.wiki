@@ -7,6 +7,7 @@
 * [Monika Ležatková](https://github.com/MonikaLezatkova)
 * [Tomáš Madeja](https://github.com/TomasMadeja)
 * [Martin Trubelík](https://github.com/MartinTrubelik)
+* [Zdeněk David](https://github.com/Zdendav)
 
 #### **Assignment:**
 
@@ -28,3 +29,4 @@ Student are to design and develop Java application for recording income and spen
 * XML database - [Tomáš Madeja](https://github.com/TomasMadeja)
 * Functionality - [Martin Trubelík](https://github.com/MartinTrubelik)
 * GUI - [Monika Ležatková](https://github.com/MonikaLezatkova)
+* wiki, web - [Zdeněk David](https://github.com/Zdendav)
