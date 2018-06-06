@@ -2,4 +2,4 @@ Welcome to the AccountingJXML wiki!
 
 # Contents
 * Introduction ([cz](https://github.com/TomasMadeja/AccountingJXML/wiki/AccountingJXML-(cz)), [en](https://github.com/TomasMadeja/AccountingJXML/wiki/AccountingJXML-(en)))
-* Application design ([cz](https://github.com/TomasMadeja/AccountingJXML/wiki/AccountingJXML-(cz)), [en](https://github.com/TomasMadeja/AccountingJXML/wiki/AccountingJXML-(en)))
+* Application design ([cz](https://github.com/TomasMadeja/AccountingJXML/wiki/Application-design-(cz)), [en](https://github.com/TomasMadeja/AccountingJXML/wiki/AccountingJXML-(en)))
