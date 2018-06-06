@@ -30,8 +30,3 @@ Studenti navrhnou a vytvoří desktopovou aplikaci v Javě pro evidenci příjm�
 * GUI - [Monika Ležatková](https://github.com/MonikaLezatkova)
 * Wiki, web - [Zdeněk David](https://github.com/Zdendav)
 
-#### XML databáze
-Textový popis: Naše databáze má uloženého majitele (Owner), který má tyto parametry
-String name, String address, String ico, String dic, String bank, String note, String email, String telephone,
-proto aby byl Owner korektní a bylo umožněno ho uložit, musí být všechny položky až na note vyplněny a projít kontrolou regulárních výrazů na předpokládané vstupy daných parametrů. Tato kontrola probíhá ve funkcionální části aplikace automaticky při vyplňování jednotlivých položek v GUI.
-Jeho příjmy a výdaje jsou reprezentovány obchodem s entitou a vztahem, zda byla transakce nákup nebo prodej.
