@@ -6,4 +6,4 @@ Welcome to the AccountingJXML wiki!
 * Application design ([cz](https://github.com/TomasMadeja/AccountingJXML/wiki/Application-design-(cz)), [en](https://github.com/TomasMadeja/AccountingJXML/wiki/Application-design-(en)))
 * Technical documentation ([cz](https://github.com/TomasMadeja/AccountingJXML/wiki/Technical-documentation-(cz)), [en](https://github.com/TomasMadeja/AccountingJXML/wiki/Technical-documentation-(en)))
 * Used technologies ([cz](https://github.com/TomasMadeja/AccountingJXML/wiki/Used-technologies-(cz)), [en](https://github.com/TomasMadeja/AccountingJXML/wiki/Used-technologies-(en)))
-* JavaDoc ([Click](AccountingJXML/doc/javadoc/index.html))
+* JavaDoc <a href="https://github.com/TomasMadeja/AccountingJXML/blob/master/docs/javadoc/index.html">J</a>
